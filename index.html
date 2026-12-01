@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171717">
+<title>KAMBA GO | Comprou. Chamou. Chegou.</title>
+<style>
+:root{--orange:#f97316;--dark:#171717;--ink:#222;--muted:#6b7280;--line:#e5e7eb;--bg:#f7f7f8;--green:#16834a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--dark);color:#fff;padding:16px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:13px;background:var(--orange);display:grid;place-items:center;font-size:23px}.brand strong{font-size:21px;letter-spacing:.5px}.tag{font-size:10px;color:#fdba74;letter-spacing:1.3px}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,select,input{font:inherit}button{border:0;border-radius:10px;padding:11px 15px;background:var(--orange);color:white;font-weight:700;cursor:pointer}button:hover{filter:brightness(.96)}button.secondary{background:#292929;color:white}button.outline{background:white;border:1px solid var(--line);color:#333}button:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:1120px;margin:28px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#21160f,#3a2113);border-radius:22px;color:white;padding:34px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:8px 0 14px}.hero p{color:#e5e5e5;max-width:600px;line-height:1.6}.hero-art{font-size:100px;text-align:center}.eyebrow{color:#fdba74;font-size:12px;font-weight:800;letter-spacing:1.5px}
+h2{margin:0 0 8px;font-size:25px}.sub{color:var(--muted);margin:0 0 20px;line-height:1.5}.section{margin:30px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 5px 18px #00000008}.card h3{margin:5px 0 8px}.price{font-size:28px;font-weight:850;color:var(--green)}.muted{color:var(--muted);font-size:13px;line-height:1.5}.pill{display:inline-block;border-radius:999px;padding:5px 9px;background:#fff1e8;color:#b94c08;font-size:11px;font-weight:800}.layout{display:grid;grid-template-columns:240px 1fr;gap:18px}.sidebar{display:flex;flex-direction:column;gap:8px}.sidebar button{text-align:left;background:white;border:1px solid var(--line);color:#333}.sidebar button.active{background:#fff1e8;border-color:#fdba74;color:#a34106}.panel{min-height:380px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #f0f0f0}.row:last-child{border:0}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.field label{font-size:13px;font-weight:700}.field input,.field select{width:100%;border:1px solid #d8dce2;border-radius:10px;padding:12px;background:white}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.total{font-size:25px;font-weight:850;color:var(--green)}.notice{padding:12px 14px;border-radius:12px;background:#f0fdf4;color:#166534;font-size:13px;margin:12px 0}.warning{background:#fff7ed;color:#9a3412}.empty{padding:25px;text-align:center;border:1px dashed #d1d5db;border-radius:12px;color:var(--muted)}footer{text-align:center;padding:30px 16px;color:#777;font-size:12px}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding:25px}.hero-art{display:none}.grid{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.sidebar{display:grid;grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">🏍️</div><div><strong>KAMBA GO</strong><div class="tag">COMPROU. CHAMOU. CHEGOU.</div></div></div>
+ <nav><button class="secondary" onclick="showView('home')">Início</button><button onclick="showView('app')">Abrir plataforma</button></nav>
+</header>
+<main>
+<section id="home">
+ <div class="hero"><div><div class="eyebrow">MARKETPLACE + ENTREGAS</div><h1>As lojas vendem.<br>Os motoboys entregam.</h1><p>Uma plataforma para conectar lojas, clientes e motoboys. Começamos em Luanda, com visão de expansão para Angola e outros mercados.</p><button onclick="showView('app')">Experimentar KAMBA GO →</button></div><div class="hero-art">🛍️ 📦 🛵</div></div>
+ <div class="section"><h2>Uma plataforma, três experiências</h2><p class="sub">Cada utilizador tem ferramentas próprias, ligadas ao mesmo sistema de encomendas.</p><div class="grid">
+ <article class="card"><div style="font-size:32px">🛒</div><h3>Clientes</h3><p class="muted">Descobrem lojas, escolhem produtos, pagam e acompanham entregas.</p></article>
+ <article class="card"><div style="font-size:32px">🏪</div><h3>Lojas</h3><p class="muted">Publicam produtos, recebem encomendas e acompanham vendas.</p></article>
+ <article class="card"><div style="font-size:32px">🏍️</div><h3>Motoboys</h3><p class="muted">Recebem ofertas próximas, aceitam entregas e atualizam o estado do pedido.</p></article>
+ </div></div>
+ <div class="section"><h2>Planos para lojas</h2><p class="sub">15 dias grátis para experimentar. Depois, a loja escolhe o plano.</p><div class="grid">
+ <article class="card"><span class="pill">START</span><h3>Kamba Start</h3><div class="price">5.000 Kz<small style="font-size:13px;color:#777"> / mês</small></div><p class="muted">Até 30 produtos · Gestão de encomendas · Painel de vendas</p></article>
+ <article class="card" style="border:2px solid #f97316"><span class="pill">MAIS ESCOLHIDO</span><h3>Kamba Pro</h3><div class="price">12.000 Kz<small style="font-size:13px;color:#777"> / mês</small></div><p class="muted">Produtos ilimitados · Estatísticas · Promoções · Suporte prioritário</p></article>
+ <article class="card"><span class="pill">EMPRESAS</span><h3>Kamba Business</h3><div class="price">25.000 Kz<small style="font-size:13px;color:#777"> / mês</small></div><p class="muted">Várias filiais · Funcionários · Relatórios avançados</p></article>
+ </div><p class="muted">Comissão adicional: 3% por venda concluída. A taxa de entrega é paga pelo cliente.</p></div>
+</section>
+<section id="app" hidden>
+ <div style="margin-bottom:20px"><div class="eyebrow" style="color:#c45a13">ÁREA DE DEMONSTRAÇÃO</div><h2>Plataforma KAMBA GO</h2><p class="sub">Experimente os fluxos principais. Os dados desta demonstração ficam apenas neste navegador e não representam operações reais.</p></div>
+ <div class="layout">
+  <aside class="sidebar">
+   <button class="active" data-role="Cliente" onclick="setRole('Cliente',this)">🛒 Cliente</button>
+   <button data-role="Loja" onclick="setRole('Loja',this)">🏪 Loja</button>
+   <button data-role="Motoboy" onclick="setRole('Motoboy',this)">🏍️ Motoboy</button>
+   <button data-role="Admin" onclick="setRole('Admin',this)">⚙️ Administração</button>
+  </aside>
+  <div class="card panel" id="panel"></div>
+ </div>
+</section>
+</main>
+<footer>KAMBA GO · Protótipo inicial · Angola · 2026<br>Esta demonstração não processa pagamentos nem localiza motoboys em tempo real.</footer>
+<script>
+let role='Cliente',order=null,accepted=false,orderStatus='A aguardar motoboy',riderAvailable=true;
+const money=n=>(Number(n)||0).toLocaleString('pt-PT')+' Kz';
+function feeFor(k){k=Number(k)||0;if(k<=2)return 700;if(k<=5)return 1200;if(k<=10)return 2000;if(k<=15)return 3000;if(k<=20)return 4000;return null}
+function showView(v){document.getElementById('home').hidden=v!=='home';document.getElementById('app').hidden=v!=='app';if(v==='app')render()}
+function setRole(r,el){role=r;document.querySelectorAll('.sidebar button').forEach(b=>b.classList.toggle('active',b.dataset.role===r));render()}
+function createOrder(){let product=document.getElementById('product').value.trim(),price=Number(document.getElementById('price').value),address=document.getElementById('address').value.trim(),km=Number(document.getElementById('km').value),fee=feeFor(km);if(!product||!price||price<1||!address||km<0){alert('Preenche corretamente todos os campos.');return}order={product,price,address,km,fee};accepted=false;orderStatus='A aguardar motoboy';render();alert('Encomenda criada na demonstração!')}
+function acceptOrder(){if(!order||accepted||!riderAvailable)return;accepted=true;orderStatus='Motoboy aceitou';render()}
+function updateStatus(s){orderStatus=s;render()}
+function render(){
+ const p=document.getElementById('panel');let html='';
+ if(role==='Cliente'){
+ html=`<h2>Fazer uma encomenda</h2><p class="sub">Escolhe o produto e indica o endereço de entrega.</p>
+ <div class="field"><label>Produto</label><input id="product" placeholder="Ex.: Ténis desportivo"></div>
+ <div class="two"><div class="field"><label>Preço do produto (Kz)</label><input id="price" type="number" min="1" placeholder="20000"></div><div class="field"><label>Distância estimada (km)</label><input id="km" type="number" min="0" step=".1" value="5" oninput="updateQuote()"></div></div>
+ <div class="field"><label>Endereço de entrega</label><input id="address" placeholder="Ex.: Maianga, Luanda"></div>
+ <div class="notice" id="quote">Entrega estimada: <b>1.200 Kz</b>. Comissão da loja: 3% sobre os produtos.</div><button onclick="createOrder()">Confirmar encomenda</button>
+ ${order?`<div class="section"><h3>Última encomenda</h3><div class="row"><span>${order.product}</span><b>${money(order.price)}</b></div><div class="row"><span>Entrega</span><b>${order.fee===null?'Sob consulta':money(order.fee)}</b></div><div class="row"><span>Estado</span><b>${orderStatus}</b></div></div>`:''}`;
+ }else if(role==='Loja'){
+ html=`<h2>Painel da loja</h2><p class="sub">Gestão de encomendas e plano de subscrição.</p><div class="grid" style="grid-template-columns:repeat(2,1fr)"><div class="card"><span class="muted">Encomendas de teste</span><h2>${order?1:0}</h2></div><div class="card"><span class="muted">Comissão por venda</span><h2>3%</h2></div></div><div class="section"><h3>Plano e período experimental</h3><div class="notice">15 dias grátis para novas lojas. A comissão de 3% aplica-se desde a primeira venda concluída.</div><div class="row"><span>Kamba Start</span><b>5.000 Kz/mês</b></div><div class="row"><span>Kamba Pro</span><b>12.000 Kz/mês</b></div><div class="row"><span>Kamba Business</span><b>25.000 Kz/mês</b></div></div><h3>Encomendas recebidas</h3>${order?`<div class="row"><span>${order.product} · ${order.address}</span><b>${money(order.price)}</b></div><div class="row"><span>Estado</span><b>${orderStatus}</b></div>`:'<div class="empty">Ainda não existem encomendas. Cria uma como cliente.</div>'}`;
+ }else if(role==='Motoboy'){
+ html=`<h2>Painel do motoboy</h2><p class="sub">Recebe ofertas quando estiveres disponível.</p><div class="notice ${riderAvailable?'':'warning'}">Estado: <b>${riderAvailable?'Disponível':'Ocupado'}</b></div><button class="outline" onclick="riderAvailable=!riderAvailable;render()">${riderAvailable?'Ficar ocupado':'Ficar disponível'}</button><div class="section"><h3>Ofertas de entrega</h3>${order&&!accepted&&riderAvailable?`<div class="card"><span class="pill">NOVA OFERTA</span><h3>${order.product}</h3><p class="muted">${order.address} · ${order.km} km</p><div class="row"><span>Valor estimado para motoboy*</span><b>${order.fee===null?'A definir':money(Math.round(order.fee*.85))}</b></div><button onclick="acceptOrder()">Aceitar entrega</button></div>`:order&&accepted?`<div class="card"><span class="pill">ENTREGA ATRIBUÍDA</span><h3>${order.product}</h3><p class="muted">${order.address}</p><p><b>${orderStatus}</b></p><button onclick="updateStatus('Produto recolhido')">Confirmar recolha</button> <button onclick="updateStatus('Entregue')">Concluir entrega</button></div>`:'<div class="empty">Sem ofertas disponíveis neste momento.</div>'}</div><p class="muted">*Exemplo de distribuição ilustrativa. O valor real do motoboy será configurado na operação.</p>`;
+ }else{
+ let comm=order?Math.round(order.price*.03):0;
+ html=`<h2>Painel administrativo</h2><p class="sub">Visão geral das operações do KAMBA GO.</p><div class="grid" style="grid-template-columns:repeat(2,1fr)"><div class="card"><span class="muted">Encomendas</span><h2>${order?1:0}</h2></div><div class="card"><span class="muted">Comissão simulada</span><h2>${money(comm)}</h2></div></div><div class="section"><h3>Configuração comercial</h3><div class="row"><span>Comissão sobre vendas</span><b>3%</b></div><div class="row"><span>Período experimental</span><b>15 dias</b></div><div class="row"><span>Taxa base até 2 km</span><b>700 Kz</b></div><div class="row"><span>Pagador da entrega</span><b>Cliente</b></div><div class="row"><span>Distribuição de pedidos</span><b>Motoboys próximos</b></div></div><h3>Encomenda atual</h3>${order?`<div class="row"><span>${order.product}</span><b>${money(order.price)}</b></div><div class="row"><span>Estado</span><b>${orderStatus}</b></div>`:'<div class="empty">Ainda não existem encomendas.</div>'}`;
+ }
+ p.innerHTML=html;
+}
+function updateQuote(){let k=Number(document.getElementById('km').value),f=feeFor(k);document.getElementById('quote').innerHTML='Entrega estimada: <b>'+(f===null?'Sob consulta':money(f))+'</b>. Comissão da loja: 3% sobre os produtos.'}
+render();
+</script>
+</body>
+</html>
